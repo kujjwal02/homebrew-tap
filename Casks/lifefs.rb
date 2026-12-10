@@ -1,8 +1,8 @@
 # The Homebrew cask for lifefs. `scripts/release/publish.sh cask` and the Release workflow fill
 # the three @...@ names and write the file to Casks/lifefs.rb in the tap.
 cask "lifefs" do
-  version "0.1.0"
-  sha256 "d7e4d75a32813eeb22625de8887e5f2c8981e5c0cedfe48c68aafecda56f624f"
+  version "0.1.1"
+  sha256 "eba56cde32bb394aff0f3de13bbda3b20b5f83439d4e4e94d78436b069caf8da"
 
   url "https://github.com/kujjwal02/lifefs/releases/download/v#{version}/lifefs_#{version}_aarch64.dmg"
   name "lifefs"
